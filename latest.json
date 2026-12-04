@@ -1,1 +1,5 @@
-{"version": "0.0.0", "download": "", "notes": ""}
+{
+  "version": "0.3.3",
+  "download": "https://github.com/nichendersonvideo-code/event-albums-releases/releases/tag/v0.3.3",
+  "notes": "App build ships compiled code only (no readable source inside the app)."
+}
